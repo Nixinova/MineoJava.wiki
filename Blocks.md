@@ -6,8 +6,6 @@
 | Layer | 1 |
 | Added | 0.0.1 |
 ### History
-| | |
-| -- | -- |
 | Version | Changes |
 | :--: | :-- |
 | 0.0.12 | Bedrock now generates only as world layer 0. |
@@ -56,7 +54,7 @@
 | 0.0.8 | Stone now generates randomly in the world floor. |
 | 0.0.1 | Added stone as unused. |
 
-# Sky
+## Sky
 | | |
 | -- | -- |
 | Name | Sky |

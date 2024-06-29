@@ -2,16 +2,16 @@ There are various options that users can control. The file is found in %appdata%
 
 ## List
 
-fileVersion (see below)
-seed: default 100
-worldSize: default 40
-renderDistance: default 40
-gamma: default 0.8
-gravity: default 0.2
-sensitivity: default 0.005
-walkSpeed: default 0.5
-sprintSpeed: default 0.8
-jumpHeight: default 1.0
+- fileVersion (see below)
+- seed: default 100
+- worldSize: default 40
+- renderDistance: default 40
+- gamma: default 0.8
+- gravity: default 0.2
+- sensitivity: default 0.005
+- walkSpeed: default 0.5
+- sprintSpeed: default 0.8
+- jumpHeight: default 1.0
 
 ### Data version
 This is a number used to denote whether an options.txt file is too new or old for the current version.
@@ -19,7 +19,7 @@ The current data version is `1.1`.
 
 ## History
 | Version | Changes |
-| -- | -- |
+| :--: | :-- |
 | 0.0.12_6 | Changed renderDistance and jumpHeight options to use blocks as a unit<br>Changed gamma option scale<br>Changed default renderDistance to 50,<br>jumpHeight to 1.0, gamma to 0.8, and gravity to 0.2<br>Removed jumpStrength and texturesFolder options |
 | 0.0.12_5 | Changed default gamma to 6.0<br>Changed default worldSize to 40 |
 | 0.0.11_1 | Changed options file format<br>Reset options version to 1.0 |
@@ -38,8 +38,8 @@ Merged moveSpeed and walkSpeed options into walkSpeed<br>Fixed gravity option |
 | 0.0.3 | Game now gets reads and writes data from %appdata%.mineo\options.txt |
 
 ### Data version history
-| Mineo ver | Data ver |
-| -- | -- |
+| Mineo version | Data version |
+| :--: | :-- |
 | 0.0.12_6 | 1.1 |
 | 0.0.11_1 | 1.0 |
 | 0.0.10_8 | 5 |

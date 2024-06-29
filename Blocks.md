@@ -35,21 +35,21 @@
 | Slot | 3 |
 | Layer | 3-9 |
 | Added | 0.0.1 |
-=== History ===
+### History
 | Version | Changes |
 | :--: | :-- |
 | 0.0.12 | Dirt now generates in layers 2-10 of the world. |
 | 0.0.8 | Dirt now generates randomly in the world floor. |
 | 0.0.1 | Added dirt as unused. |
 
-== Stone ==
+## Stone
 | | |
 | -- | -- |
 | Name | Stone |
 | Slot | 4 |
 | Layer | 2-7 |
 | Added | 0.0.1 |
-=== Stone ===
+### History
 | Version | Changes |
 | :--: | :-- |
 | 0.0.12 | Stone now generates in layers 2-8 of the world. |

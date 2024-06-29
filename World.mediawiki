@@ -6,6 +6,8 @@ The world is generated in layers. The first layer is bedrock, then followed by s
 The world size is determined by [[options]].txt with a default of 40 blocks wide.
 
 == History ==
+| Version | Changes |
+| -- | -- |
 | 0.0.12_5 | Changed default world size to 40 blocks. |
 | 0.0.12 | World is now made up of layers. |
 | 0.0.11 | World no longer repeats infinitely.<br>Fixed world origin being off-center. |

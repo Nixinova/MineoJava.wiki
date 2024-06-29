@@ -1,5 +1,4 @@
 ## Bedrock
-| | |
 | -- | -- |
 | Name | Bedrock |
 | Slot | 1 |

@@ -2,8 +2,6 @@ This page lists all **versions** of Mineo Java.
 
 # 0.0.16_1
 
-<div style="float:right;">
-
 | | |
 | -- | -- |
 | **Version** | 0.0.16_1 |
@@ -12,17 +10,11 @@ This page lists all **versions** of Mineo Java.
 | **Data version** | 1.1 |
 | &Leftarrow; [0.0.16](#0016) | &nbsp; |
 
-</div>
-
 - Fixed incorrect hovered block calculation
 - Changed "lowest ground" debug text line to "floor"
 - Removed being able to place blocks by pressing Z
 
-<div style="clear:both;"></div>
-
 # 0.0.16
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -32,8 +24,6 @@ This page lists all **versions** of Mineo Java.
 | **Data version** | 1.1 |
 | &Leftarrow; [0.0.15](#0015) <br> &nbsp; | &nbsp; <br> [0.0.16_1](#0016_1) &rarr; |
 
-</div>
-
 - Blocks now render in 3D
 - Added raycast rendering
 - Added cooldown to mouse button actions
@@ -42,11 +32,7 @@ This page lists all **versions** of Mineo Java.
 - Changed font size of game version to 1.25x
 - Blocks can now also be placed by pressing Z
 
-<div style="clear:both;"></div>
-
 # 0.0.15
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -56,15 +42,9 @@ This page lists all **versions** of Mineo Java.
 | **Data version** | 1.1 |
 | &Leftarrow; [0.0.14](#0014) <br> &larr; [0.0.14_1](#0014_1) | [0.0.16](#0016) &Rightarrow; <br> &nbsp; |
 
-</div>
-
 Reupload of [0.0.14_1](#0014_1).
 
-<div style="clear:both;"></div>
-
 # 0.0.14_1
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -74,17 +54,11 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.1 |
 | &Leftarrow; [0.0.14](#0014) | [0.0.15](#0015) &Rightarrow; |
 
-</div>
-
 - Left click now breaks blocks
 - Right click now places blocks on top of another
 - Top layer of world is now jagged
 
-<div style="clear:both;"></div>
-
 # 0.0.14
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -94,19 +68,13 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.1 |
 | &Leftarrow; [0.0.13](#0013) <br> &larr; [0.0.13_5](#0013_5) | [0.0.15](#0015) &Rightarrow; <br> [0.0.14_1](#0014_1) &rarr; |
 
-</div>
-
 - World is now properly 3D
 - Game now renders in 2.5D
 - Player can now look fully up and down
 - World size is now locked to 10 blocks in radius for performance reasons
 - Removed distance fog effect
 
-<div style="clear:both;"></div>
-
 # 0.0.13_5
-<div style="float:right;">
-
 | | |
 | -- | -- |
 | **Version** | 0.0.13_5 |
@@ -115,18 +83,12 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.1 |
 | &Leftarrow; [0.0.12](#0012) <br> &larr; [0.0.13_4](#0013_4) | [0.0.14](#0014) &Rightarrow; <br> &nbsp; |
 
-</div>
-
 - Reverted FPS measuring change
 - Changed default sensitivity back to 0.005
 - Fixed block duplication at origin
 - Fixed textures being mirrored along world origin
 
-<div style="clear:both;"></div>
-
 # 0.0.13_4
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -136,17 +98,11 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.1 |
 | &Leftarrow; [0.0.12](#0012) <br> &larr; [0.0.13_3](#0013_3) | [0.0.14](#0014) &Rightarrow; <br> [0.0.13_5](#0013_5) &rarr; |
 
-</div>
-
 - Changed coordinate display to show current block to 1 decimal place
 - Changed Y coordinate origin
 - Fixed being able to Shift while in the void
 
-<div style="clear:both;"></div>
-
 # 0.0.13_3
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -156,16 +112,10 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.1 |
 | &Leftarrow; [0.0.13](#0013) <br> [0.0.13_2](#0013_2) | [0.0.14](#0014) &Rightarrow; <br> [0.0.13_4](#0013_4) &rarr; |
 
-</div>
-
 - Changed how FPS is measured
 - Changed default sensitivity to 0.003
 
-<div style="clear:both;"></div>
-
 # 0.0.13_2
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -175,16 +125,10 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.1 |
 | &Leftarrow; [0.0.13](#0013) <br> &larr; [0.0.13_1](#0013_1) | [0.0.14](#0014) &Rightarrow; <br> [0.0.13_3](#0013_3) &rarr; |
 
-</div>
-
 - Made game start in windowed fullscreen
 - Fixed position of hotbar
 
-<div style="clear:both;"></div>
-
 # 0.0.13_1
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -194,18 +138,12 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.1 |
 | &Leftarrow; [0.0.13](#0013) <br> &nbsp; | [0.0.14](#0014) &Rightarrow; <br> [0.0.13_2](#0013_2) &rarr; |
 
-</div>
-
 - Changed world layer falling to use gravity value
 - Fixed double-jumping by implementing a key cooldown
 - Fixed Y-position not updating
 - Fixed world layer falling effect
 
-<div style="clear:both;"></div>
-
 # 0.0.13
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -215,17 +153,11 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.1 |
 | &Leftarrow; [0.0.12](#0012) <br> &larr; [0.0.12_6](#0012_6) | [0.0.14](#0014) &Rightarrow; <br> [0.0.13_1](#0013_1) &rarr; |
 
-</div>
-
 - Added a hotbar, showing all available blocks, with the selected block outlined
 - Added a preview of the selected block, displayed in top right
 - Changed cursor to be white
 
-<div style="clear:both;"></div>
-
 # 0.0.12_6
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -235,19 +167,13 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.1 |
 | &Leftarrow; [0.0.12](#0012) <br> &larr; [0.0.12_5](#0012_5) | [0.0.13](#0013) &Rightarrow; <br> &nbsp; |
 
-</div>
-
 - Changed renderDistance and jumpHeight options to use blocks as a unit
 - Changed gamma option scale
 - Changed default renderDistance to 50, jumpHeight to 1.0, gamma to 0.8, and gravity to 0.2
 - Removed jumpStrength and texturesFolder options
 - Upgraded options version to 1.1
 
-<div style="clear:both;"></div>
-
 # 0.0.12_5
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -257,17 +183,11 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.0 |
 | &Leftarrow; [0.0.12](#0012) <br> &larr; [0.0.12_4](#0012_4) | [0.0.13](#0013) &Rightarrow; <br> [0.0.12_6](#0012_6) &rarr; |
 
-</div>
-
 - Changed default gamma to 6.0
 - Changed default worldSize to 40
 - Changed position of options warning message
 
-<div style="clear:both;"></div>
-
 # 0.0.12_4
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -277,15 +197,9 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.0 |
 | &Leftarrow; [0.0.12](#0012) <br> &larr; [0.0.12_3](#0012_3) | [0.0.13](#0013) &Rightarrow; <br> [0.0.12_5](#0012_5) &rarr; |
 
-</div>
-
 - Player is now put on the ground of the world layer when Shift is unpressed
 
-<div style="clear:both;"></div>
-
 # 0.0.12_3
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -295,16 +209,10 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.0 |
 | &Leftarrow; [0.0.12](#0012) <br> &larr; [0.0.12_2](#0012_2) | [0.0.13](#0013) &Rightarrow; <br> [0.0.12_4](#0012_4) &rarr; |
 
-</div>
-
 - Changed internal coordinate system
 - Changed layer falling effect
 
-<div style="clear:both;"></div>
-
 # 0.0.12_2
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -314,17 +222,11 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.0 |
 | &Leftarrow; [0.0.12](#0012) <br> &larr; [0.0.12_1](#0012_1) | [0.0.13](#0013) &Rightarrow; <br> [0.0.12_3](#0012_3) &rarr; |
 
-</div>
-
 - Changed sprint key from Shift to Control
 - Player now only falls through world layers when holding Shift
 - Fixed Y-position not updating
 
-<div style="clear:both;"></div>
-
 # 0.0.12_1
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -334,15 +236,9 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.0 |
 | &Leftarrow; [0.0.12](#0012) <br> &nbsp; | [0.0.13](#0013) &Rightarrow; <br> [0.0.12_2](#0012_2) &rarr; |
 
-</div>
-
 - Player now slowly falls through the world layers
 
-<div style="clear:both;"></div>
-
 # 0.0.12
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -352,17 +248,11 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.0 |
 | &Leftarrow; [0.0.11](#0011) <br> &larr; [0.0.11_2](#0011_2) | [0.0.13](#0013) &Rightarrow; <br> [0.0.12_1](#0012_1) &rarr; |
 
-</div>
-
 - Added layers of blocks to the world
 - World is made up of bedrock, stone and dirt, dirt, and grass layers
 - Go up a layer by jumping
 
-<div style="clear:both;"></div>
-
 # 0.0.11_2
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -372,15 +262,9 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.0 |
 | &Leftarrow; [0.0.11](#0011) <br> &larr; [0.0.11_1](#0011_1) | [0.0.12](#0012) &Rightarrow; <br> &nbsp; |
 
-</div>
-
 - Made void darker
 
-<div style="clear:both;">
-
 # 0.0.11_1
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -390,17 +274,11 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 1.0 |
 | &Leftarrow; [0.0.11](#0011) <br> &nbsp; | [0.0.12](#0012) &Rightarrow; <br> [0.0.11_2](#0011_2) &rarr; |
 
-</div>
-
 - Changed options file format
 - Reset options version to 1.0
 - Changed options incompatibility warning message
 
-<div style="clear:both;">
-
 # 0.0.11
-
-<div style="float:right;">
 
 | | |
 | -- | -- |
@@ -410,8 +288,6 @@ Reupload of [0.0.14_1](#0014_1).
 | **Data version** | 5 |
 | &Leftarrow; [0.0.10](#0010) <br> &larr; [0.0.10_8](#0010_8) | [0.0.12](#0012) &Rightarrow; <br> [0.0.11_1](#0011_1) &rarr; |
 
-</div>
-
 - World no longer repeats infinitely
 - Added the void
 - Changed options file version to 6
@@ -419,8 +295,6 @@ Reupload of [0.0.14_1](#0014_1).
 - Renamed rotationSpeed option to sensitivity
 - Removed skyHeight and groundHeight options
 - Fixed world origin being off-center
-
-<div style="clear:both;">
 
 # 0.0.10_8
 *2024-06-20 20:16*

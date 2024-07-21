@@ -1,5 +1,7 @@
 The **world** is the environment that the player can move around in.
 
+As of: v0.0.12_6.
+
 ## Generation
 The world is generated in layers of [blocks](block). The first layer is bedrock, then followed by several layers of dirt and stone interspersed. Layers 8 and 9 are wholly dirt and layer 10 is grass.
 

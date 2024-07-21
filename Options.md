@@ -1,5 +1,7 @@
 There are various options that users can control. The file is found in %appdata%/.mineo.
 
+As of: v0.0.12_6.
+
 ## List
 
 - fileVersion (see below)

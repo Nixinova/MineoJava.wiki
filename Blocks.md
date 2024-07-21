@@ -1,3 +1,7 @@
+All **blocks** in Mineo Java.
+
+As of: v0.0.12_6.
+
 ## Bedrock
 | | |
 | -- | -- |

@@ -1,5 +1,107 @@
 This page lists all **versions** of Mineo Java.
 
+# 0.0.19
+
+| | |
+| -- | -- |
+| **Version** | 0.0.19 |
+| **Date** | 2024-07-25 |
+| **Time** | 20:17 |
+| **Data version** | 1.1 |
+| &Leftarrow; [0.0.18](#0017) <br> &larr; [0.0.18_1](#0018_1) | &nbsp; |
+
+- Blocks are now placed adjacent to the hovered block face
+- Block textures are now applied to each face separately
+- Block texels are now larger
+- Fixed orientation of block textures
+
+# 0.0.18_1
+
+| | |
+| -- | -- |
+| **Version** | 0.0.18_1 |
+| **Date** | 2024-07-25 |
+| **Time** | 16:45 |
+| **Data version** | 1.1 |
+| &Leftarrow; [0.0.18](#0017) | [0.0.19](#0019) &Rightarrow; |
+
+- Collision is now based per-block instead of from the lowest ground in a column
+- Changed player height to 1.8 blocks
+- Removed "floor" debug text line
+
+# 0.0.18
+
+| | |
+| -- | -- |
+| **Version** | 0.0.18 |
+| **Date** | 2024-07-25 |
+| **Time** | 00:39 |
+| **Data version** | 1.1 |
+| &Leftarrow; [0.0.17](#0017) <br> &larr; [0.0.17_3](#0017_3) | [0.0.19](#0018) &Rightarrow; <br> [0.0.18_1](#0018_1) &rarr; |
+
+- Added block face culling
+- World now only generates along the positive axes
+- World now abides by worldSize option again
+- World now generates in layers again
+  - Top layer is now randomly offset by 1 or 2 blocks
+  - Top layer of world is always grass
+  - The three layers below the top layer are dirt
+  - The rest of the layers down to Y=1 are stone
+  - The bottom layer remains bedrock
+
+# 0.0.17_3
+
+| | |
+| -- | -- |
+| **Version** | 0.0.17_3 |
+| **Date** | 2024-07-24 |
+| **Time** | 23:03 |
+| **Data version** | 1.1 |
+| &Leftarrow; [0.0.17](#0017) <br> &larr; [0.0.17_2](#0017_2) | [0.0.18](#0018) &Rightarrow; <br> &nbsp; |
+
+- Fixed movement smoothening
+- Improved rendering performance
+
+# 0.0.17_2
+
+| | |
+| -- | -- |
+| **Version** | 0.0.17_2 |
+| **Date** | 2024-07-21 |
+| **Time** | 22:28 |
+| **Data version** | 1.1 |
+| &Leftarrow; [0.0.17](#0017) <br> &larr; [0.0.17_1](#0017_1) | [0.0.18](#0018) &Rightarrow; <br> [0.0.17_3](#0017_3) &rarr; |
+
+- Changed rendering to make closer texels overwrite farther texels
+
+# 0.0.17_1
+
+| | |
+| -- | -- |
+| **Version** | 0.0.17_1 |
+| **Date** | 2024-07-21 |
+| **Time** | 22:11 |
+| **Data version** | 1.1 |
+| &Leftarrow; [0.0.17](#0017) <br> &nbsp; | [0.0.18](#0018) &Rightarrow; <br> [0.0.17_2](#0017_2) &rarr; |
+
+- Changed rendering culling
+- Tweaked world generation
+
+# 0.0.17
+
+| | |
+| -- | -- |
+| **Version** | 0.0.17 |
+| **Date** | 2024-07-21 |
+| **Time** | 21:47 |
+| **Data version** | 1.1 |
+| &Leftarrow; [0.0.16](#0016) <br> &larr; [0.0.16_1](#0016_1) | [0.0.18](#0018) &Rightarrow; <br> [0.0.17_1](#0017_1) &rarr; |
+
+- Re-added distance fog effect
+- Blocks are now only rendered within the specified renderDistance
+- Changed default gamma to 1.0
+- Tweaked raycasting start position
+
 # 0.0.16_1
 
 | | |
@@ -8,7 +110,7 @@ This page lists all **versions** of Mineo Java.
 | **Date** | 2024-07-19 |
 | **Time** | 13:29 |
 | **Data version** | 1.1 |
-| &Leftarrow; [0.0.16](#0016) | &nbsp; |
+| &Leftarrow; [0.0.16](#0016) | [0.0.17](#0017) &Rightarrow; |
 
 - Fixed incorrect hovered block calculation
 - Changed "lowest ground" debug text line to "floor"
